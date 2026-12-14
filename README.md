@@ -64,3 +64,11 @@ Supabase's default Auth email sender is for testing and has strict rate limits. 
 ```bash
 npm run build
 ```
+
+## Install FreshLedger
+
+Open FreshLedger over HTTPS. In a supported desktop or Android browser, use its install option. On iPhone or iPad, open FreshLedger in Safari and choose **Share → Add to Home Screen**.
+
+After one online visit, FreshLedger can show a connection screen when launched offline. Signing in, viewing workspace records, and saving changes require an internet connection.
+
+To check installability locally, run `npm run build` followed by `npm run preview` and open the localhost preview. The service worker registers in production builds.
