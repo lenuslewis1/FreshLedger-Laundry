@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { createRoot } from 'react-dom/client';
+import InstallApp from './InstallApp';
 import { hasSupabaseConfig, supabase } from './supabaseClient';
 import './styles.css';
 
@@ -689,6 +690,7 @@ function AuthScreen({ message }) {
           </button>
           <button className="link-button" onClick={() => setMode(mode === 'reset' ? 'sign-in' : 'reset')}>Forgot password?</button>
         </div>
+        <InstallApp visible={mode === 'sign-in'} />
       </section>
     </main>
   );
